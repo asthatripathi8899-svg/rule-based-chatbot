@@ -1,0 +1,35 @@
+==============================================
+  SynBot - Simple Rule-Based Chatbot
+  Commands: /history  /clear  /help  /exit
+==============================================
+SynBot: Hello! Ask me about AI or just say hi.
+You: Hello
+SynBot: Hello! How can I help you today?
+You: How are you?
+SynBot: I'm doing great, thanks for asking! How about you?
+You: What can you do?
+SynBot: I can greet you, do small talk, tell the time/date, tell jokes and answer basic AI questions (try 'what is machine learning?'). Type /history to see our chat or /exit to quit.
+You: What is machine learning?
+SynBot: Machine Learning is a subset of AI in which systems learn patterns from data instead of being explicitly programmed.
+You: explain neural networks
+SynBot: A neural network is a model made of layers of connected nodes (neurons) that learns by adjusting the weights of its connections.
+You: tell me about A*
+SynBot: A* is a best-first graph search algorithm that finds the shortest path using f(n) = g(n) + h(n).
+You: what is regex
+SynBot: A regular expression (regex) is a compact pattern language used to search and match text.
+You: whats NLP
+SynBot: Natural Language Processing (NLP) lets computers understand, interpret and generate human language.
+You: what is machien learning
+SynBot: Machine Learning is a subset of AI in which systems learn patterns from data instead of being explicitly programmed.
+You: tell me a joke
+SynBot: Why do programmers prefer dark mode? Because light attracts bugs!
+You: what time is it
+SynBot: The current time is 07:41 AM.
+You: what is quantum gravity
+SynBot: I don't know that yet. Could you rephrase?
+You: thanks
+SynBot: Happy to help!
+You: bye
+SynBot: Bye! Come back soon.
+
+[Conversation saved to /tmp/lg/chat_20261207_074113.txt]

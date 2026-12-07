@@ -1,0 +1,69 @@
+{
+  "intents": [
+    {
+      "name": "greeting",
+      "patterns": ["\\b(hi|hello|hey|hola|namaste)\\b", "\\bgood (morning|afternoon|evening)\\b"],
+      "responses": ["Hello! How can I help you today?", "Hi there! Ask me anything about AI.", "Hey! Nice to see you."]
+    },
+    {
+      "name": "how_are_you",
+      "patterns": ["\\bhow are (you|u)\\b", "\\bhow('s| is) it going\\b"],
+      "responses": ["I'm doing great, thanks for asking! How about you?", "All systems running smoothly. How are you?"]
+    },
+    {
+      "name": "name",
+      "patterns": ["\\b(your name|who are you|what are you)\\b"],
+      "responses": ["I am SynBot, a rule-based chatbot built during the SyntecXHub AI internship."]
+    },
+    {
+      "name": "help",
+      "patterns": ["\\b(help|what can you do|options|commands)\\b"],
+      "responses": ["I can greet you, do small talk, tell the time/date, tell jokes and answer basic AI questions (try 'what is machine learning?'). Type /history to see our chat or /exit to quit."]
+    },
+    {
+      "name": "thanks",
+      "patterns": ["\\b(thanks|thank you|thx|ty)\\b"],
+      "responses": ["You're welcome!", "Happy to help!", "Anytime!"]
+    },
+    {
+      "name": "joke",
+      "patterns": ["\\b(joke|funny|make me laugh)\\b"],
+      "responses": [
+        "Why do programmers prefer dark mode? Because light attracts bugs!",
+        "Why did the neural network go to school? To improve its layers of education!",
+        "I told my computer I needed a break. It said: no problem, I'll go to sleep."
+      ]
+    },
+    {
+      "name": "time",
+      "patterns": ["\\b(time|clock)\\b"],
+      "responses": ["__TIME__"]
+    },
+    {
+      "name": "date",
+      "patterns": ["\\b(date|today|day is it)\\b"],
+      "responses": ["__DATE__"]
+    },
+    {
+      "name": "small_talk_age",
+      "patterns": ["\\bhow old are you\\b"],
+      "responses": ["I was created recently, so I'm very young in bot years!"]
+    },
+    {
+      "name": "small_talk_creator",
+      "patterns": ["\\b(who (made|created|built) you)\\b"],
+      "responses": ["I was built in Python by an intern as part of the SyntecXHub AI internship."]
+    },
+    {
+      "name": "farewell",
+      "patterns": ["\\b(bye|goodbye|see you|take care|exit|quit)\\b"],
+      "responses": ["Goodbye! Have a great day.", "Bye! Come back soon."],
+      "ends_conversation": true
+    }
+  ],
+  "fallback": [
+    "Sorry, I did not understand that. Type 'help' to see what I can do.",
+    "I don't know that yet. Could you rephrase?",
+    "Hmm, that is outside my knowledge. Try asking about AI topics."
+  ]
+}

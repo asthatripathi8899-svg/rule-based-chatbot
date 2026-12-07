@@ -1,0 +1,22 @@
+{
+  "artificial intelligence": "Artificial Intelligence (AI) is the field of building machines that can perform tasks that normally require human intelligence, such as reasoning, learning, perception and decision making.",
+  "machine learning": "Machine Learning is a subset of AI in which systems learn patterns from data instead of being explicitly programmed.",
+  "deep learning": "Deep Learning is a branch of machine learning that uses multi-layer neural networks to learn complex patterns from large amounts of data.",
+  "neural network": "A neural network is a model made of layers of connected nodes (neurons) that learns by adjusting the weights of its connections.",
+  "nlp": "Natural Language Processing (NLP) lets computers understand, interpret and generate human language.",
+  "natural language processing": "Natural Language Processing (NLP) lets computers understand, interpret and generate human language.",
+  "chatbot": "A chatbot is a program that simulates conversation with users, using either fixed rules or machine learning.",
+  "rule based chatbot": "A rule-based chatbot answers by matching user input against predefined patterns and returning scripted responses.",
+  "pattern matching": "Pattern matching compares input text with predefined patterns (for example regular expressions) to decide how to respond.",
+  "regex": "A regular expression (regex) is a compact pattern language used to search and match text.",
+  "intent": "An intent is the goal behind a user's message, for example greeting, asking for help or making small talk.",
+  "a*": "A* is a best-first graph search algorithm that finds the shortest path using f(n) = g(n) + h(n).",
+  "heuristic": "A heuristic is an estimate of the remaining cost to reach a goal; it guides search algorithms such as A*.",
+  "supervised learning": "Supervised learning trains a model on labelled examples so it can predict labels for new data.",
+  "unsupervised learning": "Unsupervised learning finds hidden structure, such as clusters, in data that has no labels.",
+  "reinforcement learning": "Reinforcement learning trains an agent to take actions in an environment to maximise cumulative reward.",
+  "python": "Python is a high-level programming language widely used in AI because of its simple syntax and rich libraries.",
+  "turing test": "The Turing Test, proposed by Alan Turing, checks whether a machine can converse so well that a human cannot tell it from another human.",
+  "aiml": "AIML (Artificial Intelligence Markup Language) is an XML-based language for writing rule-based chatbot patterns and templates.",
+  "syntecxhub": "SYNTECXHUB is the organization that offered this virtual Artificial Intelligence internship."
+}
